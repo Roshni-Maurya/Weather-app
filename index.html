@@ -89,7 +89,7 @@ async function getWeather(lat, lon) {
 }
 
 async function search(name) {
-  $("msg").textContent = "Loading....";
+  $("msg").textContent = "Loading.....";
   $("out").hidden = true;
   try {
     const place = await getCoords(name);
